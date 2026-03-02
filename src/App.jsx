@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Brain, Target, Activity, Users, Zap, Shield, TrendingUp, Compass, ExternalLink, Check } from 'lucide-react';
+import { ArrowRight, Brain, Target, Activity, Zap, Shield, TrendingUp, Compass, ExternalLink, Check } from 'lucide-react';
 
 const App = () => {
   return (
@@ -50,6 +50,11 @@ const App = () => {
         
         .animate-scroll:hover {
           animation-play-state: paused;
+        }
+
+        .mask-image-gradient {
+          mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+          -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
         }
       `}</style>
 
